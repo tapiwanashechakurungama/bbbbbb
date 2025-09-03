@@ -126,14 +126,14 @@
 }
 
 .user-message {
-    background-color: #4a9ee2b4;
-    color: white;
+    background-color: #ACFCAC;
+    color: black;
     margin-left: auto;
     border-bottom-right-radius: 5px;
 }
 
 .bot-message {
-    background-color: #1a2430;
+    background-color: #304155;
     color: white;
     margin-right: auto;
     border-bottom-left-radius: 5px;
