@@ -50,12 +50,62 @@
 
 /* Chatbot Header */
 .chatbot-header {
-    background-color: #2f4157;
+    background-color: #1a2430;
     color: white;
-    padding: 15px 20px;
+    padding: 12px 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 1px solid #2a3a4b;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.imagecontainer{
+    background-color: #fff;
+    border-radius: 50%;
+    border: 1px solid #4a9ee2;
+    padding: 5px;
+}
+
+.header-logo {
+    width: 36px;
+    height: 36px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    
+}
+
+.header-text {
+    line-height: 1.2;
+}
+
+.chatbot-title {
+    font-weight: 600;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.online-status {
+    font-size: 12px;
+    color: #4a9ee2;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.online-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #4a9ee2;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
 }
 
 .chatbot-title {

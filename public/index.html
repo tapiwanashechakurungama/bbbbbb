@@ -97,6 +97,7 @@
         .chatbot-title {
             display: flex;
             flex-direction: column;
+            margin-bottom: 3px;
         }
         .online-status {
             display: flex;
@@ -160,14 +161,17 @@
     <!-- Chatbot Container -->
     <div class="chatbot-container" id="chatbotContainer">
         <div class="chatbot-header">
-            <div class="chatbot-title">
-                <span>Great People Support</span>
-                <div class="online-status">
-                    <span class="online-dot"></span>
-                    <span>Online</span>
+            <div class="header-content">
+               <div class="imagecontainer"> <img src="https://gpzim.com/gpimages/-logo-fullColor-rgbsys.svg" alt="Logo" class="header-logo"></div>
+                <div class="header-text">
+                    <div class="chatbot-title">GREAT PEOPLE SUPPORT AI</div>
+                    <div class="online-status">
+                        <span class="online-dot"></span>
+                        Online
+                    </div>
                 </div>
             </div>
-            <button class="close-btn" id="closeChat">&times;</button>
+            <button id="closeChat" class="close-btn">×</button>
         </div>
         
         <div class="chat-messages" id="chatMessages">
