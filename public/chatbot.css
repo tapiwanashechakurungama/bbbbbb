@@ -58,7 +58,10 @@
     align-items: center;
     border-bottom: 1px solid #2a3a4b;
 }
-
+#chatMessagesContainer{
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
 .header-content {
     display: flex;
     align-items: center;
@@ -186,7 +189,7 @@
     background-color: #304155;
     color: white;
     margin-right: auto;
-    border-bottom-left-radius: 5px;
+    border-top-left-radius: 0px;
 }
 
 /* Chat Input */
