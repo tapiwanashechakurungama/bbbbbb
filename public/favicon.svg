@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="#4F46E5"/>
+  
+  <!-- Chat bubble body -->
+  <path d="M128 176h256v160c0 17.7-14.3 32-32 32H224l-64 48v-48h-32c-17.7 0-32-14.3-32-32V176z" fill="white"/>
+  
+  <!-- Chat bubble tail -->
+  <path d="M288 368l32-32h80c17.7 0 32-14.3 32-32V176c0-17.7-14.3-32-32-32H128c-17.7 0-32 14.3-32 32v128c0 17.7 14.3 32 32 32h32v48l64-48h64z" fill="white" fill-opacity="0.9"/>
+  
+  <!-- Eyes -->
+  <circle cx="200" cy="256" r="16" fill="#4F46E5"/>
+  <circle cx="312" cy="256" r="16" fill="#4F46E5"/>
+  
+  <!-- Smile -->
+  <path d="M176 304c0 13.3 10.7 24 24 24h112c13.3 0 24-10.7 24-24s-10.7-24-24-24H200c-13.3 0-24 10.7-24 24z" fill="#4F46E5"/>
+</svg>

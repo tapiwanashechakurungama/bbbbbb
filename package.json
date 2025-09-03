@@ -1,0 +1,24 @@
+{
+  "name": "gpzimchatbot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@langchain/community": "^0.3.54",
+    "@langchain/openai": "^0.6.11",
+    "@tensorflow/tfjs-node": "^4.15.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "langchain": "^0.3.32",
+    "mammoth": "^1.10.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
