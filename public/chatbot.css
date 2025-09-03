@@ -1,11 +1,14 @@
 /* Chatbot Container */
+/* Responsive Chat Container */
 .chatbot-container {
     position: fixed;
     bottom: 20px;
     right: 20px;
     width: 380px;
-    height: 600px;
-    background-color: #364658;
+    max-width: calc(100% - 40px);
+    height: 80vh;
+    max-height: 700px;
+    background-color: #ffffffd3;
     border-radius: 15px;
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
     display: flex;
@@ -16,7 +19,27 @@
     visibility: hidden;
     transition: all 0.3s ease;
     z-index: 1000;
-    margin-right: 70px; /* Add margin to prevent overlap with toggle button */
+}
+
+/* Hide toggle button when chat is active */
+.chatbot-toggle.hidden {
+    display: none;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+    .chatbot-container {
+        width: calc(100% - 40px);
+        right: 20px;
+        left: 20px;
+        bottom: 20px;
+        height: 85vh;
+    }
+    
+    .chatbot-toggle {
+        right: 20px;
+        bottom: 20px;
+    }
 }
 
 .chatbot-container.active {
@@ -178,10 +201,14 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    color: white;
+    font-size: 24px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
     cursor: pointer;
     z-index: 1001;
     transition: all 0.3s ease;
+    border: none;
+    outline: none;
 }
 
 .chatbot-toggle:hover {

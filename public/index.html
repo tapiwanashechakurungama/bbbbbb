@@ -202,19 +202,25 @@
             const sendButton = document.getElementById('sendButton');
 
             // Toggle chat
-            chatbotToggle.addEventListener('click', () => {
+            function toggleChat() {
                 const isOpening = !chatbotContainer.classList.contains('active');
                 chatbotContainer.classList.toggle('active');
+                chatbotToggle.classList.toggle('hidden', isOpening);
                 
                 if (isOpening) {
                     chatInitialized = true;
+                    userInput.focus();
                 }
-            });
+            }
+            
+            // Toggle chat on button click
+            chatbotToggle.addEventListener('click', toggleChat);
 
             // Close chat
             closeChat.addEventListener('click', (e) => {
                 e.stopPropagation();
                 chatbotContainer.classList.remove('active');
+                chatbotToggle.classList.remove('hidden');
             });
 
             // Send message on button click
