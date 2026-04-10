@@ -164,7 +164,7 @@
             <div class="header-content">
                <div class="imagecontainer"> <img src="https://gpzim.com/gpimages/-logo-fullColor-rgbsys.svg" alt="Logo" class="header-logo"></div>
                 <div class="header-text">
-                    <div class="chatbot-title">GREAT PEOPLE SUPPORT AI</div>
+                    <div class="chatbot-title">ZOU HARARE SRC AI</div>
                     <div class="online-status">
                         <span class="online-dot"></span>
                         Online
@@ -177,7 +177,7 @@
         <div class="chat-messages" id="chatMessages">
             <div class="welcome-message">
                 <div class="message bot-message">
-                    Hello! I'm your Great People assistant. How can I help you today?
+                    Hello! I'm your ZOU Harare SRC assistant. How can I help you today?
                 </div>
             </div>
             <div id="chatMessagesContainer">
@@ -281,7 +281,12 @@
 
                     // Add bot response
                     if (data.reply) {
-                        addMessage(data.reply, 'bot');
+                        // Check if response has options
+                        if (data.options && data.options.length > 0) {
+                            addMessageWithOptions(data.reply, data.options);
+                        } else {
+                            addMessage(data.reply, 'bot');
+                        }
                     } else {
                         addMessage('I apologize, but I encountered an error processing your request.', 'bot');
                     }
@@ -301,6 +306,43 @@
                 messageDiv.textContent = text;
                 
                 // Insert in the messages container, after the welcome message
+                const chatMessagesContainer = document.getElementById('chatMessagesContainer');
+                chatMessagesContainer.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            function addMessageWithOptions(text, options) {
+                if (!text) return;
+                
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `message bot-message`;
+                
+                // Add text
+                const textDiv = document.createElement('div');
+                textDiv.textContent = text;
+                messageDiv.appendChild(textDiv);
+                
+                // Add options buttons
+                if (options && options.length > 0) {
+                    const optionsDiv = document.createElement('div');
+                    optionsDiv.className = 'options-container';
+                    optionsDiv.style.cssText = 'display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px;';
+                    
+                    options.forEach(option => {
+                        const button = document.createElement('button');
+                        button.className = 'option-button';
+                        button.textContent = option.label;
+                        button.style.cssText = 'background: #4a5568; color: white; border: none; padding: 8px 12px; border-radius: 15px; cursor: pointer; font-size: 12px;';
+                        button.onclick = () => {
+                            userInput.value = option.value;
+                            sendMessage();
+                        };
+                        optionsDiv.appendChild(button);
+                    });
+                    
+                    messageDiv.appendChild(optionsDiv);
+                }
+                
                 const chatMessagesContainer = document.getElementById('chatMessagesContainer');
                 chatMessagesContainer.appendChild(messageDiv);
                 chatMessages.scrollTop = chatMessages.scrollHeight;
